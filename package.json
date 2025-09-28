@@ -1,0 +1,38 @@
+{
+  "name": "dlgh-depin",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "docker:build": "docker build -t dlgh-depin .",
+    "docker:run": "docker run -p 3000:3000 dlgh-depin",
+    "docker:compose:up": "docker-compose up -d",
+    "docker:compose:down": "docker-compose down",
+    "docker:compose:logs": "docker-compose logs -f",
+    "deploy:staging": "npm run build && wrangler pages deploy out --compatibility-date=2023-10-30",
+    "deploy:prod": "npm run build && wrangler pages deploy out",
+    "test": "jest",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "autoprefixer": "^10.4.21",
+    "mermaid": "^11.12.0",
+    "next": "^15.5.0",
+    "next-intl": "^4.3.9",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "^15.5.0",
+    "postcss": "^8.0.0",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5"
+  }
+}

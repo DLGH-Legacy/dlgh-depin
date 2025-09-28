@@ -1,0 +1,266 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# Testing
+/coverage
+
+# Next.js
+/.next/
+/out/
+
+# Production
+/build
+
+# Misc
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env files
+.env*.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Grunt intermediate storage (https://gruntjs.com/creating-plugins#storing-task-files)
+.grunt
+
+# Bower dependency directory (https://bower.io/)
+bower_components
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary addons (https://nodejs.org/api/addons.html)
+build/Release
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+.env.docker
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+
+# Wallet files and keys
+*.key
+*.pem
+*.kwallet
+keyring/
+*#wallet*
+
+# Build artifacts
+dist/
+build/
+*.min.js
+*.min.css
+
+# Cache directories
+.cache/
+.tmp/
+temp/
+.cache
+
+# Backup files
+*.bak
+*.backup
+*.orig
+*.swp
+*.swo
+
+# Patch files
+*.patch
+*.diff
+
+# System files
+.kernel
+sysctl.conf
+/proc
+/sys
+
+# Hardware scans and diagnostics
+/hardware-scans/
+/diagnostic-logs/
+/benchmark-results/
+
+# Blockchain data
+geth-data/
+/chaindata/
+/nodedata/
+
+# DePIN specific
+/miner-data/
+/validator-logs/
+/staking-keys/
+
+# Swap files
+*.swp
+*.swo
+*~
+
+# Configuration overrides
+*.override
+*.local.conf
+config.local.*
+
+# Secrets and credentials (double check these are ignored)
+secrets/
+credentials/
+*.keytab
+*.jks
+
+# Large data files
+*.zip
+*.7z
+*.tar.gz
+*.tar.bz2
+*.iso
+*.dmg
+large-files/
+
+# Generated files
+generated/
+auto-generated/
+
+# Package manager specific
+.yarn/cache
+.yarn/install-state.gz
+.pnpm-debug.log*
+.pnpm/
+.yarnrc.yml
+
+# CI/CD artifacts
+.github/artifacts/
+actions-runner/
+test-results.xml
+
+# Monitoring data
+prometheus-data/
+grafana-data/
+logs-*/
+
+# Temporary development files
+scratch/
+experiments/

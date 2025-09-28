@@ -1,0 +1,54 @@
+version: '3.8'
+
+services:
+  dlgh-depin:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      - NODE_ENV=production
+      - NEXT_TELEMETRY_DISABLED=1
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:3000"]
+      interval: 30s
+      retries: 3
+      start_period: 40s
+      timeout: 30s
+    networks:
+      - dlgh-network
+
+  # Optional: PostgreSQL for future database needs
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: dlgh_depin
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    networks:
+      - dlgh-network
+    profiles:
+      - db
+
+  # Optional: Redis for caching
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    networks:
+      - dlgh-network
+    profiles:
+      - cache
+
+volumes:
+  postgres_data:
+
+networks:
+  dlgh-network:
+    driver: bridge
